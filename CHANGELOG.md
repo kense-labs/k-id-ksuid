@@ -2,6 +2,14 @@
 
 All notable changes to `k-id-ksuid` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `is_valid`, `to_bytes`, `from_bytes`, `compare`, and `is_nil` public APIs.
+
+### Changed
+- Optimized `parse_ksuid` and `encode` to use 5x32-bit limbs instead of 20 byte-wise passes.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
